@@ -19,10 +19,8 @@ Project is created with:
 * ATODESK TINKERCAD [Open](https://www.tinkercad.com/)
 	
 ## Components required
-
-### 1-servo motor rotate 90 degrees .
-### 2-servo motor rotate 90 degrees and back to 0 degree after 3 sec .
-### 3- Control multiple servo motors using Potentiometer
+1. Arduino ANO 
+2. 5 servo 
 
 ## Block diagram
 ### 1-servo motor rotate 90 degrees .
